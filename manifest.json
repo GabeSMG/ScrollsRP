@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "name": "SKSE Loader",
+      "source": "skse64_loader.exe",
+      "target": "skse64_loader.exe",
+      "hash": "placeholder"
+    },
+    {
+      "name": "Configuração do servidor",
+      "source": "server.ini",
+      "target": "Data/ScrollsRP/server.ini",
+      "hash": "placeholder"
+    }
+  ]
+}
